@@ -8,7 +8,6 @@
 # Misc
 .DS_Store
 .eslintcache
-.env.local
 .env.*.local
 
 npm-debug.log*
@@ -42,7 +41,6 @@ dist
 /.vs/slnx.sqlite-journal
 /.vs/slnx.sqlite
 /.vs
-.vscode/generated*
 
 # Jetbrains
 .idea
